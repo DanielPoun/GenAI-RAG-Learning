@@ -1,0 +1,3 @@
+Lemmatization is the process of converting a word into its meaningful dictionary base form (called a lemma).
+
+It considers vocabulary, grammar, and sometimes the context of the word.    

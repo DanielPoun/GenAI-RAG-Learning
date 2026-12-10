@@ -1,0 +1,34 @@
+HELLO Everyone!!! Welcome to Natural Language Processing.
+
+Natural Language Processing is a branch of Artificial Intelligence.
+Natural Language Processing is a branch of Artificial Intelligence.
+
+NLP     helps computers     understand human language.
+
+Visit https://www.google.com for more information.
+Visit www.github.com to explore projects.
+
+<p>This is a paragraph about Machine Learning.</p>
+<b>Artificial Intelligence is amazing.</b>
+
+Python is awesome! 😍🔥🚀
+I love learning Data Science. 😊
+
+I can't understand this concept.
+I'm learning Python and I don't want to stop.
+It's very interesting and we'll learn more.
+
+I havv a guud knowlege of Pythn.
+Machne learnng is very importnt.
+
+Special characters: @ # $ % ^ & * ~
+Contact number: 9876543210.
+
+Running runners are running every day.
+He plays football and she is playing cricket.
+Students are studying different studies.
+The children have many books.
+The cars are moving on the roads.
+
+Machine Learning is powerful.
+Machine Learning is powerful.
